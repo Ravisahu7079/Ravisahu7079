@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Ravi 👋
 
-<!--
-**Ravisahu7079/Ravisahu7079** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught, aspiring **Junior DevOps / Cloud Support Engineer**. I learn by building real projects end to end and documenting them.
 
-Here are some ideas to get you started:
+## Featured project: RaviShop AI 2026
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+An AI-driven DevOps platform: a Flask API with an AI agent (AWS Bedrock Mantle) that debugs errors, detects anomalies and triggers self-healing, with a full CI/CD and DevSecOps pipeline.
+
+| Repo | What it has |
+|------|-------------|
+| [ravishop-ai-app](https://github.com/Ravisahu7079/ravishop-ai-app) | Flask API, AI agent, Docker, GitHub Actions CI/CD, security scans |
+| [ravishop-ai-infra](https://github.com/Ravisahu7079/ravishop-ai-infra) | Terraform (VPC, EC2, RDS, IAM) and Ansible |
+| [ravishop-ai-k8s](https://github.com/Ravisahu7079/ravishop-ai-k8s) | Kubernetes manifests, Argo CD, monitoring config |
+
+## Tools I work with
+
+-  **Cloud:** AWS (EC2, RDS, ECR, IAM, CloudWatch)
+-  **IaC and config:** Terraform, Ansible
+-  **Containers:** Docker, Docker Compose, Kubernetes (manifests), Argo CD (config)
+-  **CI/CD and security:** GitHub Actions, Gitleaks, Checkov, Trivy, Grype, flake8
+-  **Monitoring:** Prometheus, Grafana, CloudWatch
+-  **Languages and OS:** Python, Bash, Linux
+-  **API testing:** Postman
+
+## Currently
+
+Building more hands-on DevOps and cloud projects, and looking for a junior DevOps or Cloud Support role.
+
+## Connect
+
+GitHub: [@Ravisahu7079](https://github.com/Ravisahu7079)
