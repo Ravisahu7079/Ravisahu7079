@@ -4,11 +4,11 @@ Self-taught, aspiring **Junior DevOps / Cloud Support Engineer**. I learn by bui
 
 ## Featured project: RaviShop AI 2026
 
-An AI-driven DevOps platform: a Flask API with an AI agent (AWS Bedrock Mantle) that debugs errors, detects anomalies and triggers self-healing, with a full CI/CD and DevSecOps pipeline.
+A Flask API with AI endpoints (AWS Bedrock Mantle) that help debug errors, analyze anomalies and suggest heal plans, plus a cron-based self-healing script, with a CI/CD and DevSecOps pipeline (lint, unit tests, secret and vulnerability scans).
 
 | Repo | What it has |
 |------|-------------|
-| [ravishop-ai-app](https://github.com/Ravisahu7079/ravishop-ai-app) | Flask API, AI agent, Docker, GitHub Actions CI/CD, security scans |
+| [ravishop-ai-app](https://github.com/Ravisahu7079/ravishop-ai-app) | Flask API, AI endpoints, Docker, GitHub Actions CI/CD, tests, security scans |
 | [ravishop-ai-infra](https://github.com/Ravisahu7079/ravishop-ai-infra) | Terraform (VPC, EC2, RDS, IAM) and Ansible |
 | [ravishop-ai-k8s](https://github.com/Ravisahu7079/ravishop-ai-k8s) | Kubernetes manifests, Argo CD, monitoring config |
 
